@@ -21,5 +21,13 @@
 
 
 
-### 데이터 세트
+#### 데이터 세트  
+
 <img src='https://github.com/qnsekddl1/Machine_Learning_Project/assets/156397913/ffec0a26-45cc-48ba-a235-0116a6e85d2a' width='700px'>
+
+#### 전처리 작업
+
+<img src='https://github.com/qnsekddl1/Machine_Learning_Project/assets/156397913/553924a2-16b3-4510-bac9-ffa8a07f34bd' width='700px'>
+<li>결측치가 dropoff_longitude, dropoff_latitude에 각각 1개씩 있었습니다</li>
+<li>중복치는 없었습니다.</li>
+<li>결측치가 매우 적었기 때문에 결측치가 있는 행을 삭제 했습니다.</li> 
