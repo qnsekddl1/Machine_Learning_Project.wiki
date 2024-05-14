@@ -10,7 +10,11 @@
 
 
 #### 🏷️ 독립변수 설명
-<li></li>
-<li></li>
-<li></li>
-<li></li>
+<li>key: 각 운행의 고유 식별 코</li>
+<li>Fare_amount: 운행 요금</li>
+<li>pickup_datetime: 미터기가 작동된 날짜 및 시</li>
+<li>passenger_count: 승객 </li>
+<li>pickup_longitude: 승차한 경도 </li>
+<li>pickup_latitude: 승차한 위도 </li>
+<li>dropoff_longitude: 하차한 경도</li>
+<li>dropoff_latitude: 하차한 위도</li>
