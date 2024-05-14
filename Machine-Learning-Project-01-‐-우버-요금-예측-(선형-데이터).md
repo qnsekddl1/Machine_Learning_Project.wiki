@@ -58,9 +58,14 @@
 #### 1차 전처리 완료
 
 <li>1차 전처리 전 데이터들의 사분위 표이다.</li>
-<img src='https://github.com/qnsekddl1/Machine_Learning_Project/assets/156397913/28ed218e-7cd5-46f5-8df0-19ab245ad87e 'width='700px'>
+<img src='https://github.com/qnsekddl1/Machine_Learning_Project/assets/156397913/7bc22b93-5242-4dc2-af37-73ccee4a31ec' width='700px'>
 <li>1차 전처리를 완료한 후의 데이터들의 사분위 표이다. </li>
-<img src='https://github.com/qnsekddl1/Machine_Learning_Project/assets/156397913/1c4a7ca9-a1f3-4bc3-9c2c-bb0c006d967a 'width='700px'>
+<img src='https://github.com/qnsekddl1/Machine_Learning_Project/assets/156397913/01a2a9db-349a-4f13-b988-eb6c8cfbba98' width='700px'>
 
 #### 1차 전처리 전후 비교
 <li>1. 전체적으로 정상범위를 벗어나는 데이터들이 삭제 되었습니다.</li>
+
+#### 📍Cycle 1 최초 훈련
+<ul>Cycle 1-1. Multivariate Linear Regression</ul>
+<li>Multivariate Linear Regression 모델을 사용 했을 때에 MSE: 7.7953, RMSE: 27920, R2: 0.7308</li>
+
