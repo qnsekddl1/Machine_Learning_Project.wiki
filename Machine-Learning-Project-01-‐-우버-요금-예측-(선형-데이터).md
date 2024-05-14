@@ -67,5 +67,10 @@
 
 #### 📍Cycle 1 최초 훈련
 <ul>Cycle 1-1. Multivariate Linear Regression</ul>
-<li>Multivariate Linear Regression 모델을 사용 했을 때에 MSE: 7.7953, RMSE: 27920, R2: 0.7308</li>
+<li>Multivariate Linear Regression 모델을 사용 했을 때에
+MSE: 7.7953, RMSE: 27920, R2: 0.7308</li>
 
+<ul>Cycle 1-2. Polynomial Regression</ul>
+<li>polynimial Regression 모델을 사용 했을 때에 
+MSE: 6.7137, RMSE: 2.5911, MSLE: 0.0440, RMSLE: 0.2098, R2: 0.7681
+이 나왔다.
