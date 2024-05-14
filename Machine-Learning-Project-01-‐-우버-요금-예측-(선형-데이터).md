@@ -28,6 +28,9 @@
 #### 전처리 작업
 
 <img src='https://github.com/qnsekddl1/Machine_Learning_Project/assets/156397913/553924a2-16b3-4510-bac9-ffa8a07f34bd' width='700px'>
-<li>결측치가 dropoff_longitude, dropoff_latitude에 각각 1개씩 있었습니다</li>
+<li>결측치가 dropoff_longitude, dropoff_latitude에 각각 1개씩 있었습니다.</li>
 <li>중복치는 없었습니다.</li>
 <li>결측치가 매우 적었기 때문에 결측치가 있는 행을 삭제 했습니다.</li> 
+
+<img src='https://github.com/qnsekddl1/Machine_Learning_Project/assets/156397913/d3815247-85b0-4c2b-878e-37d013840f56' width='700px'>
+<li>도메인 지식을 활용하여 필요하지 않는 독립변수들에 대해선 삭제를 하였습니다.<li>
