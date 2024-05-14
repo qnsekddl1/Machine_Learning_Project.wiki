@@ -18,3 +18,8 @@
 <li>pickup_latitude: 승차한 위도 </li>
 <li>dropoff_longitude: 하차한 경도</li>
 <li>dropoff_latitude: 하차한 위도</li>
+
+
+
+### 데이터 세트
+<img src='https://github.com/qnsekddl1/Machine_Learning_Project/assets/156397913/ffec0a26-45cc-48ba-a235-0116a6e85d2a' width='700px'>
