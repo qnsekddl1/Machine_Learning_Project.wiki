@@ -66,11 +66,30 @@
 <li>1. 전체적으로 정상범위를 벗어나는 데이터들이 삭제 되었습니다.</li>
 
 #### 📍Cycle 1 최초 훈련
-<ul>Cycle 1-1. Multivariate Linear Regression</ul>
-<li>Multivariate Linear Regression 모델을 사용 했을 때에
-MSE: 7.7953, RMSE: 27920, R2: 0.7308</li>
+Cycle 1 결과
+1. Multivariate Linear Regression Model  
+MSE: 7.7953, RMSE: 2.7920, <strong>R2: 0.7308</strong>  
 
-<ul>Cycle 1-2. Polynomial Regression</ul>
-<li>polynimial Regression 모델을 사용 했을 때에 
-MSE: 6.7137, RMSE: 2.5911, MSLE: 0.0440, RMSLE: 0.2098, R2: 0.7681
-이 나왔다.
+2. Polynomial Regression Model  
+MSE: 6.7137, RMSE: 2.5911, MSLE: 0.0440, RMSLE: 0.2098, <strong>R2: 0.7681</strong>  
+
+다음 Cycle에서는 OLS와 VIF를 확인해서 다중 공선성을 해소 해보도록 하겠습니다.
+
+#### 📍Cycle 2 다중 공선성 조정
+<img src='https://github.com/qnsekddl1/Machine_Learning_Project/assets/156397913/c259e58b-dbb2-41f2-9328-aa177ab22c72' width='700px'>
+<img src='https://github.com/qnsekddl1/Machine_Learning_Project/assets/156397913/f5651e57-83ce-4989-917d-e8ae273f552c' width='700px'>
+<img src='https://github.com/qnsekddl1/Machine_Learning_Project/assets/156397913/c68e9024-2c57-4da2-ae19-2b406fa2c9c2' width='700px'>
+<li>종속변수와 각각의 독립변수들의 연관성을 확인 해보았을 때, 도메인 지식으로도 쉽게 예측 가능한 결과인 distance_km와 연관성이 제일 높았습니다.</li>
+<li>그리고 반대로 passenger_count가 연관성이 제일 낮았습니다.</li>
+<li>OLS를 확인 했을 떄에도 P-value의 값이 문제가 되는 독립변수들은 없습니다.</li>
+<li>VIF를 확인 했을 때엔 pickup_longitude, pickup_latitude, dropoff_longitude, dropoff_latitude 간의 다중 공산성이 매우 높았습니다.</li>
+<li>그 이유가 4개의 독립변수를 이용하여 distance_km 라는 독립변수를 만들어 내었기 때문입니다.</li>
+
+<span>∴ pickup_longitude, pickup_latitude, dropoff_longitude, dropoff_latitude 독립변수를 삭제하도록 하겠습니다.</span>
+
+<img src='https://github.com/qnsekddl1/Machine_Learning_Project/assets/156397913/d0d907cd-91b4-465a-b7ce-cb493edef32d' width='700px'>
+<img src='https://github.com/qnsekddl1/Machine_Learning_Project/assets/156397913/5a168d39-4886-4f10-87b8-1092cf756dfc' width='700px'>
+<li>4개의 독립변수를 삭제 후 P-value의 문제점이 보이지 않았습니다.</li>
+<li>다중 공선성을 확인 했을 때에도 해소된 것을 확인 할 수 있습니다.</li>
+
+<li>다시 훈련을 시켜보도록하겠습니다.</li>
