@@ -90,3 +90,18 @@ MSE: 5610625870.6026, RMSE: 74904.1112, MSLE: 0.0356, RMSLE: 0.1888, <strong>R2:
 이는 과적합임을 보여주는 결과들 입니다.
 
 #### 📍 Cycle 3 과적합 해소
+
+- 과적합임을 확인 후에 해당 모델을 GridSearchCV와 하이퍼 파라미터를 조정하여 과적합을 해소 해보도록 하겠습니다.
+
+<img src='https://github.com/qnsekddl1/Machine_Learning_Project/assets/156397913/495c9965-02fb-4090-9417-e7b9ba825f9b' width='775px'>
+
+<img src='https://github.com/qnsekddl1/Machine_Learning_Project/assets/156397913/1f896c1d-1da1-44bb-b4fa-facb4d1528e3' width='375px'>
+<img src='https://github.com/qnsekddl1/Machine_Learning_Project/assets/156397913/8a35d007-ed04-45d7-8d82-282296028f9a' width='400px'>
+
+#### 📍 Cycle 3 과적합 해소 결과
+- 하이퍼 파라미터를 조정하여 학습 세트와 테스트 세트의 R2 점수, MSE를 최대한으로 줄여 보았습니다.
+- 하지만 여전히 학습 세트의 R2 점수가 더 높지만 큰 차이는 아닙니다.
+- RMSE도 학습 세트와 테스트 세트 사이에서 큰 차이가 나지 않으며, 이전 결과보다 개선 되었습니다.
+
+- 최적의 하이퍼파라미터를 사용한 후 모델의 성능이 더 균형을 이루었으며, 과적합 문제가 완화되었습니다.  
+  학습 세트와 테스트 세트 모두에서 높은 R2 점수를 기록하면서도 과적합 문제를 줄일 수 있었습니다.
