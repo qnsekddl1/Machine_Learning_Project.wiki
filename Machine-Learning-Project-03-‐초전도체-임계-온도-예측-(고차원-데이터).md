@@ -73,7 +73,7 @@ MSE: 139.4583, RMSE: 11.8092, MSLE: nan, RMSLE: nan, R2: 0.8677
 ∴ 해당 데이터 세트는 비선형 데이터인 것을 알 수 있다.
 <li>위의 모델 중에선 RandomForestRegressor의 점수가 제일 높게 나왔지만, XGBRegressor을 사용하여 과적합을 확인 해보도록 하겠다.</li>
 
-#### 📍Cycle 2 과적합 확인
+#### 📍Cycle 2 과적합 여부 확인
 
 <img src='https://github.com/qnsekddl1/Machine_Learning_Project/assets/156397913/117e6e8a-6048-44a9-8bd7-e550cd7bb1e3' width='700px'>
 
@@ -83,6 +83,8 @@ MSE: 139.4583, RMSE: 11.8092, MSLE: nan, RMSLE: nan, R2: 0.8677
 
 <img src='https://github.com/qnsekddl1/Machine_Learning_Project/assets/156397913/a9874929-2a2e-48ee-ace5-0eec83433e2a' width='400px'>
 <img src='https://github.com/qnsekddl1/Machine_Learning_Project/assets/156397913/56531e40-08be-47dc-b345-739f846a1128' width='400px'>
+
+#### 📍Cycle 2 과적합 여부 확인 결과
 
 <li>테스트 데이터에 대한 평가 지표가 검증 데이터에 비해 현저히 나쁘다는 점에서 해당 모델이 과적합임을 알 수 있었습니다.</li>
 
