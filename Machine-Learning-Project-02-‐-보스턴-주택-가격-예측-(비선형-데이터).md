@@ -21,6 +21,54 @@
 #### 🏷️데이터 탐색 및 1차 전처리
 
 <img src='https://github.com/qnsekddl1/Machine_Learning_Project/assets/156397913/38f869b9-f9c6-4462-b630-86817a25735e' width='400px'>
+
 - 중복치와 결측치가 없었습니다.
 
+<img src='https://github.com/qnsekddl1/Machine_Learning_Project/assets/156397913/f2faf73e-eadf-485f-907d-b8c4fbaa3325' width='400px'>
 
+- 데이터의 비중도 크게 문제가 없었습니다.
+
+<img src='https://github.com/qnsekddl1/Machine_Learning_Project/assets/156397913/77c7f40f-89e2-44fd-a2cf-d60376c2115d' width='400px'>
+
+### 📝 산점도 확인 결과
+1. RM(방 개수)이 높아지면 MEDV(가격)가 올라가는 양의 상관관계를 보여줍니다.
+2. LSTAT(저소득층 비율)이 높아지만 MEDV(가격)가 낮아지는 음의 상관관계를보여줍니다.
+3. PTRAIO(학생-교사 비율)은 어떠한 상관관계가 있다고 단정 짓기 어려운 형태를 보여주고 있습니다.
+
+∴ RM과 LSTAT 변수는 선형적인 경향을 보이지만, 완전히 선형적이라고 단정하기는 어렵습니다.  
+PTRATIO 변수는 비선형적 요소가 더 두드러지게 나타납니다.
+
+#### 📍Cycle 1 최초 훈련
+
+<img src='(https://github.com/qnsekddl1/Machine_Learning_Project/assets/156397913/6c9215e6-b925-4008-b044-c6cda7c8cfbc' width='400px'>
+
+1. Multivariate Linear Regression  
+MSE: 6388828041.6699, RMSE: 79930.1448, MSLE: 0.0452, RMSLE: 0.2126, <strong>R2: 0.7811</strong>
+
+2. Polynomial Regression  
+SE: 4177374843.9170, RMSE: 64632.6144, MSLE: 0.0341, RMSLE: 0.1847, <strong>R2: 0.8568</strong>
+
+3. DecisionTreeRegressor  
+MSE: 8885250000.0000, RMSE: 94261.6041, MSLE: 0.0658, RMSLE: 0.2566, <strong>R2: 0.6871</strong>
+
+4. RandomForestRegressor  
+MSE: 5451429513.3300, RMSE: 73833.7966, MSLE: 0.0391, RMSLE: 0.1977, <strong>R2: 0.8080</strong>
+
+5. GradientBoostingRegressor  
+MSE: 5477458768.3950, RMSE: 74009.8559, MSLE: 0.0390, RMSLE: 0.1975, <strong>R2: 0.8071</strong>
+
+6. XGBRegressor  
+MSE: 7057310374.5096, RMSE: 84007.7995, MSLE: 0.0493, RMSLE: 0.2221, <strong>R2: 0.7515</strong>
+
+7. LGBMRegressor  
+MSE: 5610625870.6026, RMSE: 74904.1112, MSLE: 0.0356, RMSLE: 0.1888, <strong>R2: 0.8024</strong>
+
+#### 📝 Cycle 1 결과
+
+1. Linear Regression 보다 Polynomial Regression과 같은 비선형 모델들이 더 높은 성능을 보이는 것으로 보아, 비선형 데이터입니다.
+2. RandomForest, GradientBoosting 과 같은 앙방블 모델 역시 비선형성을 잘 포착하며, 높은 성능을 보입니다.
+3. Multivariate Linear Regression은 비교적 성능이 낮으며, 이는 데이터의 비선형적 패턴을 충분히 설명하지 못함을 의미합니다.  
+
+∴ 주어진 데이터 세트는 비선형적인 특성을 가지고 있으며, 이를 잘 반영하는 비선형 모델을 사용하는 것이 적합할듯 합니다.
+
+다음 Cycle에서는 RandomForest 방식을 사용하여 과적합 여부를 확인하고 필요 시 과적합을 해소해보도록 하겠습니다.
