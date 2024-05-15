@@ -52,8 +52,26 @@
 
 - 언더 샘플링을 통해 Result의 비중을 맞춰 주었습니다.
 
-#### 🏷️ OLS와 다중 공선성, Correlation을 확인
+#### 🏷️ OLS와 다중 공선성, Correlation 확인
 
-<img src='' width='400px'>
-<img src='' width='400px'>
-<img src='' width='400px'>
+<img src='https://github.com/qnsekddl1/Machine_Learning_Project/assets/156397913/2bc25990-033e-4677-a3e8-184a5b6c06cf' width='500px'><br>
+- P-value 값이 0.05를 넘어가는 독립변수 MCH가 있었습니다.
+<img src='https://github.com/qnsekddl1/Machine_Learning_Project/assets/156397913/abe87c1e-f3f3-4b66-ba2c-e858c2b23855' width='400px'><br>
+- Correlation을 확인 했었을 때, 독립변수들이 종속변수들과 대체적으로 연괂성이 적다는 걸 알 수 있었습니다.
+<img src='https://github.com/qnsekddl1/Machine_Learning_Project/assets/156397913/215f2c62-13b9-46dc-bfa4-ff3d44677da2' width='400px'><br>
+- 다중 공선성도 아주 크게 문제 되는 부분도 없었습니다.
+<img src='https://github.com/qnsekddl1/Machine_Learning_Project/assets/156397913/0026623c-5339-4724-8a60-13575b426745' width='400px'>
+- 히트맵 상으로도 변수들끼리의 상관관계가 높은 것들이 없었습니다.
+
+#### 📍Cycle 1 최초 훈련
+<img src='https://github.com/qnsekddl1/Machine_Learning_Project/assets/156397913/b0d520d1-4920-43ac-865a-abf124aa75e9' width='700px'>
+
+<img src='https://github.com/qnsekddl1/Machine_Learning_Project/assets/156397913/77468175-7110-4a7c-8b65-ce15690a08b5' width='400px'>
+
+- 최초 훈련을 진행 했을 때, 평가 지표들을 종합해볼 때,
+- 1. 정밀도와 재현율이 균형을 이루고 있습니다.
+- 2. F1 점수와 AUC 점수도 양호한 편입니다.
+- 3. 전체적으로 높은 점수가 나온 것에 대해 과적합을 의심해볼 필요가 있다고 생각 합니다.
+
+
+#### 📍Cycle 2 과적합 여부 확인
