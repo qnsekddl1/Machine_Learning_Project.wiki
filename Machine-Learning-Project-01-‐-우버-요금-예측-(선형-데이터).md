@@ -66,7 +66,7 @@
 <li>1. 전체적으로 정상범위를 벗어나는 데이터들이 삭제 되었습니다.</li>
 
 #### 📍Cycle 1 최초 훈련
-Cycle 1 결과
+#### 📝 Cycle 1 결과
 1. Multivariate Linear Regression Model  
 MSE: 7.7953, RMSE: 2.7920, <strong>R2: 0.7308</strong>  
 
@@ -94,7 +94,7 @@ MSE: 6.7137, RMSE: 2.5911, MSLE: 0.0440, RMSLE: 0.2098, <strong>R2: 0.7681</stro
 
 <li>다시 훈련을 시켜보도록하겠습니다.</li>
 
-Cycle 2 결과
+#### 📝Cycle 2 결과
 1. Multivariate Linear Regression Model  
 MSE: 7.9817, RMSE: 2.8252, <strong>R2: 0.7243</strong>  
 
@@ -103,3 +103,25 @@ MSE: 7.6954, RMSE: 2.7741, MSLE: 0.0487, RMSLE: 0.2206, <strong>R2: 0.7302</stro
 
 <li>다중 공선성을 해소하며 독립변수들을 삭제 했기 때문에 점수가 미세하게 조금씩 떨어졌습니다.</li>
 <li>다음은 독립변수와 종속변수의 분포를 확인하고 필요 시 분포를 조정해보도록 하겠습니다.</li>
+
+#### 📍 Cycle 3 분포 확인 후 조정
+<li>먼저 독립변수와 종속변수의 분포를 확인 했다.</li>
+<img src='https://github.com/qnsekddl1/Machine_Learning_Project/assets/156397913/ec854dae-8440-4f93-8904-30910c8531f3' width='700px'>
+<li>종속변수는 yeo-jonhson 변환을 하여 분포를 맞춰주도록 하고, 독립변수 distance_km는 로그 치환을 사용하여 분포를 맞춰주도록 하겠습니다.</li>
+
+<img src='https://github.com/qnsekddl1/Machine_Learning_Project/assets/156397913/dc47ee40-4ce6-4765-8395-c41cae5396ba' width='700px'>
+<li>분포를 조정하여 종속변수와 독립변수의 분포를 정규분포화 했습니다.</li>
+<li>다음으론 분포를 조정한 데이터 세트로 훈련을 시켜보도록 하겠습니다.</li>
+
+#### 📝 Cycle 3 결과
+1. Polynomial Regression Model 
+MSE: 0.2823, RMSE: 0.5313, R2: 0.7182
+
+<li>Polynomial Regression을 사용하여 digree=7일 때, R2 점수가 0.7182로 제일 높았습니다.</li>
+<li>다음으로는 과적합을 확인 해보도록 하겠습니다.</li>
+
+#### Cycle 4 과적합 확인
+<img src='https://github.com/qnsekddl1/Machine_Learning_Project/assets/156397913/39aa60e5-96df-404f-8491-4400961d3019' width='700px'>
+
+<li>예측 데이의 로스값과 검증 데이터의 로스값이 거즌 일치하는 형태를 나타냅니다.</li>
+<li>이로 인해 해당 훈련에는 과적합이 없었다는 것을 알 수 있습니다.</li>
