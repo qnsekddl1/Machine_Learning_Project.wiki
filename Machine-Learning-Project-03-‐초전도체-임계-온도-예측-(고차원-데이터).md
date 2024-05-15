@@ -87,3 +87,27 @@ MSE: 139.4583, RMSE: 11.8092, MSLE: nan, RMSLE: nan, R2: 0.8677
 <li>테스트 데이터에 대한 평가 지표가 검증 데이터에 비해 현저히 나쁘다는 점에서 해당 모델이 과적합임을 알 수 있었습니다.</li>
 
 #### 📍Cycle 3 하이퍼 파라미터 조정을 통한 과적합 해소를 해보도록 하겠습니다.
+<li>최적의 하이퍼 파라미터들을 통해 과적합을 해소 했습니다.</li>
+<li>
+Best hyperparameters: {<br>
+'xgbm__colsample_bytree': 1.0,<br>
+'xgbm__learning_rate': 0.3,<br>
+'xgbm__max_depth': 6,<br>
+'xgbm__min_child_weight': 3,<br>
+'xgbm__n_estimators': 150,<br>
+'xgbm__subsample': 1.0<br>
+}
+</li>
+
+<img src='https://github.com/qnsekddl1/Machine_Learning_Project/assets/156397913/98d743c5-0608-4458-bd6d-ae78a3c00bfd' width='700px'>
+
+### 📝 Total Result
+
+<img src='https://github.com/qnsekddl1/Machine_Learning_Project/assets/156397913/5b0111ae-c59f-457a-9beb-7cfe08549e57' width='700px'>
+
+1. 해당 데이터는 Linear Regressor와 Polynomial Regressor의 점수보다 다른 모델들이 점수가 높게 나온 것을 보아 비선형 데이터 세트인 것을 알 수 있다.
+2. 그 중에서도 RandomForestRegressor 모델의 R2 점수가 제일 높았다.  
+   (R2 점수가 가장 RandomForestRegressor이지만 데이터 양이 많고 점수차이가 제일 적게 나는 XGBRegressor를 사용해서 후를 진행했다.)
+3. XGBRegressor를로 진행 했을 때, 검증 데이터와 테스트 데이터의 R2 점수와 MSE 점수가 차이가 나는 것을 통해서 과적합임을 확인 했다.
+4. 그 후 하이퍼 파마라미터를 조정해서 검증 데이터와 테스트 데이터의 R2 점수와 MSE 점수를 차이를 최대한으로 줄여보았다.
+5. 결과적으로 하이퍼 파라미터를 조정해서 과적합을 해소할 수 있었다.
