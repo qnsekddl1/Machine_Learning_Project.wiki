@@ -40,7 +40,7 @@ PTRATIO 변수는 비선형적 요소가 더 두드러지게 나타납니다.
 
 #### 📍Cycle 1 최초 훈련
 
-<img src='(https://github.com/qnsekddl1/Machine_Learning_Project/assets/156397913/6c9215e6-b925-4008-b044-c6cda7c8cfbc' width='400px'>
+<img src='https://github.com/qnsekddl1/Machine_Learning_Project/assets/156397913/6c9215e6-b925-4008-b044-c6cda7c8cfbc' width='800px'>
 
 1. Multivariate Linear Regression  
 MSE: 6388828041.6699, RMSE: 79930.1448, MSLE: 0.0452, RMSLE: 0.2126, <strong>R2: 0.7811</strong>
@@ -72,3 +72,21 @@ MSE: 5610625870.6026, RMSE: 74904.1112, MSLE: 0.0356, RMSLE: 0.1888, <strong>R2:
 ∴ 주어진 데이터 세트는 비선형적인 특성을 가지고 있으며, 이를 잘 반영하는 비선형 모델을 사용하는 것이 적합할듯 합니다.
 
 다음 Cycle에서는 RandomForest 방식을 사용하여 과적합 여부를 확인하고 필요 시 과적합을 해소해보도록 하겠습니다.
+
+#### 📍Cycle 2 과적합 여부 확인
+
+- 교차 검즘을 통해 학습 세트와 테스트 세트를 나눠 각각의 평가지표를 비교하여 과적합 여부를 판단하겠습니다.
+<img src='https://github.com/qnsekddl1/Machine_Learning_Project/assets/156397913/b16c958e-7bb7-4dca-8b55-ce9ea8841c2a' width='800px'>
+
+<img src='https://github.com/qnsekddl1/Machine_Learning_Project/assets/156397913/4abf9b3b-a3a9-4d8f-9b0b-c3586a2e9e79)' width='400px'>
+<img src='https://github.com/qnsekddl1/Machine_Learning_Project/assets/156397913/865a5de4-3eda-4a66-a364-3e87c4003261' width='400px'>
+
+#### 📝 Cycle 2 과적합 여부 확인 결과
+1. 학습 세트에서 매우 높은 R2 점수를 얻은 것에 비해 테스트 세트에서는 낮아진 R2 점수를 보입니다.
+2. RMSE 또한 학습 세트에 비해 테스트 세트에서 크게 증가합니다.  
+   이는 모델이 학습 데이터에 비해 테스트 데이터에서 더 큰 오차를 발생시키고 있다는 것을 나타냅니다.
+
+위의 평가 지표들을 종합해 보면, 모델이 학습 데이터에 비해 테스트 데이터에서 성능이 많이 떨어지는 것을 볼 수 있습니다.  
+이는 과적합임을 보여주는 결과들 입니다.
+
+#### 📍 Cycle 3 과적합 해소
