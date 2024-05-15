@@ -93,3 +93,13 @@ MSE: 6.7137, RMSE: 2.5911, MSLE: 0.0440, RMSLE: 0.2098, <strong>R2: 0.7681</stro
 <li>다중 공선성을 확인 했을 때에도 해소된 것을 확인 할 수 있습니다.</li>
 
 <li>다시 훈련을 시켜보도록하겠습니다.</li>
+
+Cycle 2 결과
+1. Multivariate Linear Regression Model  
+MSE: 7.9817, RMSE: 2.8252, <strong>R2: 0.7243</strong>  
+
+2. Polynomial Regression Model  
+MSE: 7.6954, RMSE: 2.7741, MSLE: 0.0487, RMSLE: 0.2206, <strong>R2: 0.7302</strong>  
+
+<li>다중 공선성을 해소하며 독립변수들을 삭제 했기 때문에 점수가 미세하게 조금씩 떨어졌습니다.</li>
+<li>다음은 독립변수와 종속변수의 분포를 확인하고 필요 시 분포를 조정해보도록 하겠습니다.</li>
