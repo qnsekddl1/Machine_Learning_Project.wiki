@@ -29,10 +29,6 @@
 <li>총 66개의 종복치를 삭제 했습니다.</li>
 
 
-#### 🔖 종변수와 독립변수들간의 연관성과 전체 히트맵 확인
-<img src='https://github.com/qnsekddl1/Machine_Learning_Project/assets/156397913/3dd78647-2ab8-4705-8148-540889efd60a' width='700px'>
-<img src='https://github.com/qnsekddl1/Machine_Learning_Project/assets/156397913/eb7d26cf-f663-4442-99a0-5bbe49916e8d' width='700px'>
-
 <li>그 다음으로 OLS와 다중 공선성을 확인하여 1차적으로 변수들을 줄이고 StandardScaler로 이상치를 제거 했습니.</li>
 
 #### 🏷️ 데이터 전처리 이전 이후 데이터 세트 비교
