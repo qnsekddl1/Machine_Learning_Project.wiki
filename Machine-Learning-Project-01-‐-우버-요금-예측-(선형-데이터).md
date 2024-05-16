@@ -117,7 +117,7 @@ MSE: 7.6954, RMSE: 2.7741, MSLE: 0.0487, RMSLE: 0.2206, <strong>R2: 0.7302</stro
 1. Polynomial Regression Model 
 MSE: 0.2823, RMSE: 0.5313, R2: 0.7182
 
-<li>Polynomial Regression을 사용하여 digree=7일 때, R2 점수가 0.7182로 제일 높았습니다.</li>
+<li>Polynomial Regression을 사용하여 degree=7일 때, R2 점수가 0.7182로 제일 높았습니다.</li>
 <li>다음으로는 과적합을 확인 해보도록 하겠습니다.</li>
 
 #### Cycle 4 과적합 확인
@@ -126,3 +126,8 @@ MSE: 0.2823, RMSE: 0.5313, R2: 0.7182
 #### 📝 Cycle 4 결과
 <li>예측 데이의 로스값과 검증 데이터의 로스값이 거즌 일치하는 형태를 나타냅니다.</li>
 <li>이로 인해 해당 훈련에는 과적합이 없었다는 것을 알 수 있습니다.</li>
+
+
+
+#### 📝 Total Result
+- 해당 데이터 세트는 선형성을 뛰며 Polynomial Regression을 사용 했을 떄 점수가 제일 높았습니다.
