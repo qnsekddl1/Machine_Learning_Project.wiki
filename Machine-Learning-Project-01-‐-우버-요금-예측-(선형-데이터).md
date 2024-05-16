@@ -123,5 +123,6 @@ MSE: 0.2823, RMSE: 0.5313, R2: 0.7182
 #### Cycle 4 과적합 확인
 <img src='https://github.com/qnsekddl1/Machine_Learning_Project/assets/156397913/39aa60e5-96df-404f-8491-4400961d3019' width='700px'>
 
+#### 📝 Cycle 4 결과
 <li>예측 데이의 로스값과 검증 데이터의 로스값이 거즌 일치하는 형태를 나타냅니다.</li>
 <li>이로 인해 해당 훈련에는 과적합이 없었다는 것을 알 수 있습니다.</li>
