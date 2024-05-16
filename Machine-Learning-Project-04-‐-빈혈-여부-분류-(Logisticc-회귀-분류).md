@@ -68,6 +68,8 @@
 
 <img src='https://github.com/qnsekddl1/Machine_Learning_Project/assets/156397913/77468175-7110-4a7c-8b65-ce15690a08b5' width='400px'>
 
+#### 📍Cycle 1 최초 훈련 결과
+
 - 최초 훈련을 진행 했을 때, 평가 지표들을 종합해볼 때,
 - 1. 정밀도와 재현율이 균형을 이루고 있습니다.
 - 2. F1 점수와 AUC 점수도 양호한 편입니다.
